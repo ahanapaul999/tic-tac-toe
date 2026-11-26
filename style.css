@@ -1,0 +1,52 @@
+body{
+    background-color: rgb(169, 92, 205);
+    text-align: center;
+    
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+.container{
+    height: 70vh;
+    
+}
+.game{
+    height: 60vmin;
+    width: 60vmin;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+
+   
+}
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    
+    font-size: 35px;
+    color: rgb(85, 80, 80);
+    background-color: rgb(111, 215, 212);
+   
+   
+}
+#reset{
+    font-size: 1.25rem;
+    background-color: rgb(6, 6, 7);
+    color: rgb(205, 201, 201);
+    border-radius: 1rem;
+    background-color: rgb(1, 1, 1);
+}
+
+.msg{
+    height: 30;
+
+}
+.hide{
+    display: none;
+}
